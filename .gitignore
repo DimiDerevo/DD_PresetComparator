@@ -6,3 +6,9 @@ __pycache__/
 *.spec
 *.exe
 *.csv
+
+# Build output and local tool data
+graphify-out/
+.claude/
+.vscode/
+.vs/
