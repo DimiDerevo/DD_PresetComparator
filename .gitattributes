@@ -1,0 +1,35 @@
+# Line endings: all text files use CRLF in the working tree
+* text=auto eol=crlf
+*.sh text eol=lf
+
+# Binary files: no line ending conversion and no diff
+*.paa binary
+*.p3d binary
+*.pbo binary
+*.wrp binary
+*.rtm binary
+*.ogg binary
+*.wss binary
+*.wav binary
+*.fxy binary
+*.bikey binary
+*.bisign binary
+*.dll binary
+*.so binary
+*.exe binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.tga binary
+*.dds binary
+*.ico binary
+*.psd binary
+*.xcf binary
+*.blend binary
+*.ai binary
+*.eps binary
+*.pdf binary
+*.zip binary
+*.7z binary
